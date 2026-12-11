@@ -1,0 +1,3 @@
+Password reset
+
+Customers can reset a password from account settings using their verified email address.
